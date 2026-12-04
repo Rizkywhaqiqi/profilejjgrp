@@ -1,7 +1,5 @@
-# JOJO GROUP — interactive company profile
+# JOJO GROUP — Next.js company profile
 
-React + Vite + Tailwind CSS + Framer Motion. Run Node.js 22 LTS, npm install, npm run dev; npm run build outputs dist/ for static hosting (Vercel, shared hosting or VPS). No database or credentials needed.
+Next.js App Router, React, Tailwind CSS and Framer Motion. Use Node.js 22 LTS. Run `npm install`, `npm run dev`, and `npm run build`. Static export produces `out/`, suitable for Vercel, shared hosting, or Coolify static hosting. No database needed.
 
-Four brand profiles, six-second auto rotation, card expansion, keyboard arrows, mobile navigation and drawers. Reduced-motion disables autoplay and expansion. Placeholder photographs use Unsplash URLs; replace in src/brands.js with approved brand assets. Contact and ANA outlet information are intentionally pending. Domain jojogroup.id is proposed, not configured. Existing brand and career links point to current Vercel addresses; access may be restricted.
-
-Before launch: test image URLs, responsive layout, keyboard navigation, contrast, production build and all external links.
+Design follows the supplied HTML reference: Oswald/Inter, fullscreen hero, portrait card transitions, six-second progress, dynamic accents, brand drawer and responsive navigation. Remote photography is illustrative; fallback gradients work if unavailable. Replace imagery and logos in app/brands.js. Contact details and actual ANA outlet count are pending. Domain is not configured. Build and browser QA required before production.
