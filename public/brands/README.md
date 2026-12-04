@@ -1,1 +1,1 @@
-Place approved imagery in jojo/, jly/, guulak/, ana/ as hero.webp and logo.svg. Update src/brands.js image and logo fields. Current remote photographs are illustrative, not actual products. The emblem is a temporary text mark. Verify rights and image suitability before publication.
+Official brand logos are stored in this directory and referenced by app/brands.js. Preserve original proportions and transparency. Hero photos remain illustrative until approved photography is supplied.
