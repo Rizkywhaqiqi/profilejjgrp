@@ -24,3 +24,6 @@
 @media(max-width:760px){.stage{min-height:100svh;padding-top:env(safe-area-inset-top,0px)}.mobile-nav{top:calc(75px + env(safe-area-inset-top,0px))}.controls{flex-wrap:wrap}.drawer{padding-bottom:max(25px,env(safe-area-inset-bottom))}.card-label small{overflow-wrap:anywhere}.pause{min-width:44px}.glass{width:44px;height:44px}.secondary-cta{min-height:44px}}
 @media(max-width:360px){.controls{gap:4px}.counter{font-size:28px;margin-left:0}.slide-dots{min-width:48px}.card-label small{display:none}}
 @media(prefers-reduced-motion:reduce){.top-progress{display:none}.stage *{animation-duration:0.01ms!important;transition-duration:0.01ms!important}}
+
+/* Mobile: avoid expensive backdrop sampling and keep links native. */
+@media(max-width:760px),(pointer:coarse){.glass,.backdrop{backdrop-filter:none;-webkit-backdrop-filter:none}.glass{background:#ffffff20}.backdrop{background:#000b}.brand-card{box-shadow:0 5px 12px #0005}.hero-logo,.card-logo{filter:none}.top-progress{display:none}.drawer{box-shadow:none}.mobile-nav{box-shadow:0 6px 16px #0007}}
