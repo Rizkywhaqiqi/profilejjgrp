@@ -1,0 +1,6 @@
+import {brands} from '../../brands';
+import {notFound} from 'next/navigation';
+export function generateStaticParams(){return brands.map(brand=>({slug:brand.id}))}
+export const dynamicParams=false;
+export async function generateMetadata({params}){const {slug}=await params;const b=brands.find(item=>item.id===slug);return {title:b?b.name+' — JOJO Group':'Brand — JOJO Group',description:b?.summary}}
+export default async function BrandPage({params}){const {slug}=await params;const b=brands.find(item=>item.id===slug);if(!b)notFound();return <main className="brand-page" style={{'--brand-accent':b.id==='jojo'?'#FFC103':b.accent}}><header className="brand-page-nav"><a href="/brands/">‹ All brands</a><a href="/">JOJO GROUP</a></header><article><div className="brand-page-photo" style={{background:b.gradient}}><img src={b.image.replace('w=2400','w=960').replace('q=85','q=68')} alt="" decoding="async" fetchPriority="high"/></div><div className="brand-page-content"><p className="brand-page-kicker">{b.category}</p><h1><img src={b.logo} alt={b.name} decoding="async"/></h1><h2>{b.tagline}</h2><p>{b.summary}</p><p>{b.presence}</p><ul>{b.highlights.map(h=><li key={h}>{h}</li>)}</ul><a className="brand-page-cta" href={b.website}>Visit brand website ↗</a></div></article></main>}
